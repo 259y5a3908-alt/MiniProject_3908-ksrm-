@@ -1,18 +1,15 @@
+
 # Social Media Trend Analysis Using Machine Learning
 
 ## Overview
 
 This project analyzes social media engagement data and identifies factors that influence content popularity. The project applies data analytics techniques such as data cleaning, exploratory data analysis, visualization, SQL analysis, feature engineering, and machine learning.
 
-The objective is to understand engagement patterns and predict whether a social media post is likely to become trending.
-
----
+The objective is to understand engagement patterns and predict whether a social media post is likely to become trending
 
 ## Problem Statement
 
-Millions of social media posts are published daily across various platforms. Analyzing large volumes of engagement data manually is difficult and time-consuming. This project provides an automated approach for analyzing engagement metrics and identifying factors that contribute to trending content.
-
----
+Millions of social media posts are published daily across various platforms. Analyzing large volumes of engagement data manually is difficult and time-consuming. This project provides an automated approach for analyzing engagement metrics and identifying factors that contribute to trending content
 
 ## Objectives
 
@@ -23,8 +20,6 @@ Millions of social media posts are published daily across various platforms. Ana
 * Apply SQL queries for analytical insights.
 * Perform feature engineering.
 * Build a machine learning model for trend prediction.
-
----
 
 ## Dataset Description
 
@@ -42,8 +37,6 @@ The dataset contains the following attributes:
 
 Each record represents a social media post and its engagement metrics.
 
----
-
 ## Technologies Used
 
 * Python
@@ -54,7 +47,6 @@ Each record represents a social media post and its engagement metrics.
 * SQLite
 * Scikit-Learn
 
----
 
 ## Project Workflow
 
@@ -67,9 +59,6 @@ Each record represents a social media post and its engagement metrics.
 7. Feature Engineering
 8. Machine Learning Model Training
 9. Trend Prediction
-
----
-
 ## SQL Operations Used
 
 * SELECT
@@ -78,7 +67,6 @@ Each record represents a social media post and its engagement metrics.
 * GROUP BY
 * HAVING
 
----
 
 ## Machine Learning Model
 
@@ -86,7 +74,6 @@ Decision Tree Classifier
 
 The model is trained using engagement metrics such as likes, shares, comments, followers, hashtags, and post type to predict trending status.
 
----
 
 ## Expected Outcomes
 
@@ -97,8 +84,9 @@ The model is trained using engagement metrics such as likes, shares, comments, f
 * Total Engagement feature creation
 * Trend prediction using machine learning
 
----
+
 
 ## Conclusion
 
 This project demonstrates an end-to-end social media analytics workflow using Python, SQL, and Machine Learning. The analysis helps identify engagement patterns and provides insights into factors influencing trending content.
+
