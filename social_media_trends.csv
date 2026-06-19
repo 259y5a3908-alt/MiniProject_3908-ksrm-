@@ -1,0 +1,11 @@
+Post_ID,Platform,Likes,Shares,Comments,Followers,Hashtags,Post_Type,Trending
+1,Instagram,800,200,120,15000,5,Reel,Yes
+2,Twitter,200,40,20,5000,2,Text,No
+3,Facebook,600,150,90,10000,4,Video,Yes
+4,Instagram,100,10,5,3000,1,Image,No
+5,Twitter,450,100,50,7000,3,Text,Yes
+6,Facebook,120,20,10,4000,1,Image,No
+7,Instagram,900,250,150,20000,6,Reel,Yes
+8,Twitter,180,30,15,4500,2,Text,No
+9,Facebook,700,180,100,12000,5,Video,Yes
+10,Instagram,150,15,8,3500,1,Image,No
